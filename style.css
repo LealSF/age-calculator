@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main {
+    position: relative;
+    height: 100vh;
+}
+
+.calculator {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    padding: 2rem 3rem;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+.calculator .title {
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 3rem;
+}
+
+.calculator .cal-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    padding-bottom: 1rem;
+}
+
+.calculator .cal-form label {
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.calculator .cal-form .birth-date {
+    padding: 0.8rem 1rem;
+    font-size: 1rem;
+    border: 2px solid #000;
+    border-radius: 8px;
+}
+
+.calculator .cal-form .submit {
+    padding: 0.8rem;
+    font-size: 1rem;
+    font-weight: 600;
+    background-color: #fff;
+    border: 1px solid #000;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.calculator .cal-form .submit:hover {
+    background-color: #000;
+    color: #fff;
+}
+
+.calculator .result {
+    display: block;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.calculator .result.wrong{
+    color: red;
+}

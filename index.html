@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="./node_modules/js-datepicker/dist/datepicker.min.css">
+</head>
+<body>
+    <main>
+        <section class="calculator">
+            <h1 class="title">Age Calculator</h1>
+            <form class="cal-form" id="cal-form" action="#">
+                <label for="birth-date">Enter your birth date:</label>
+                <input type="text" name="birth-date" class="birth-date" id="birth-date">
+                <button type="submit" class="submit" id="submit">Calculate</button>
+            </form>
+            <span class="result" id="result"></span>
+        </section>
+    </main>
+
+    <script src="./node_modules/js-datepicker/dist/datepicker.min.js"></script>
+    <script src="./node_modules/luxon/build/global/luxon.js"></script>
+    <script src="./src/script.js"></script>
+</body>
+</html>
